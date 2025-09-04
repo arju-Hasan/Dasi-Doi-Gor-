@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doi gor</title>
+     <!-- font awesome cdn -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <!-- tailwind cdn -->
+     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- icon -->
+    <link class="rounded-full" rel="icon" type="image/x-icon" href="./assets/খাটির ছেয়া logo  .jpg"/>
+    <!-- custom css -->
+    <link rel="stylesheet" href="./style/style.css"/>
+</head>
+<body class="w-full">
+    <nav class="navbar bg-amber-100 flex justify-between px-5 ">
+        <div class="flex items-center gap-1">
+            <img class="h-15 rounded-full" src="./assets/খাটির ছেয়া logo  .jpg" alt="khati sowa logo">
+            <a class="btn btn-ghost normal-case !text-2xl font-bold">Doi Gor</a>
+        </div>
+        <!-- search box -->
+        <div class="flex justify-left gap-2">
+            <input class="rounded-xl p-1" type="text" placeholder="  Search...">
+            <button class="btn btn-ghost btn-circle">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" /> </svg>
+            </button>
+            <div>
+                <button class="btn btn-ghost btn-circle">
+                    <div class="indicator">
+                        <i class="fa-regular fa-heart text-2xl"></i>
+                        <span id="favorite-count" class="badge badge-xs badge-primary indicator-item">0</span>
+                    </div>
+                </button>
+            </div>
+            <div>
+                <button class="btn btn-ghost btn-circle">
+                    <div class="indicator">
+                        <i class="fa-regular fa-bell text-2xl"></i>
+                        <span class="badge badge-xs badge-primary indicator-item">2</span>
+                    </div>
+                </button>
+            </div>
+            <div>
+                <button class="btn btn-ghost btn-circle">
+                    <div class="indicator">
+                       <i class="fa-solid fa-cart-shopping text-2xl"></i>
+                        <span class="badge badge-xs badge-primary indicator-item">5</span>
+                    </div>
+                </button>
+            </div>
+             <div class="dropdown dropdown-left">
+     <div tabindex="0" role="button" class="btn btn-ghost btn-circle">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" 
+         viewBox="0 0 24 24" stroke="currentColor"> 
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" 
+            d="M4 6h16M4 12h16M4 18h7"/> 
+      </svg>
+     </div>
+     <ul tabindex="0"
+      class="menu menu-sm dropdown-content bg-transparent backdrop-blur-md rounded-box z-[1] mt-10 !w-52 vh-full p-2 shadow">
+     <li><a class="font-bold text-lg bg-blue-950 text-white rounded-xl p-2 m-1 flex justify-between">Profile <img  class="inline-block h-5 w-5 rounded-full" src="./assets/খাটির ছেয়া logo  .jpg" alt=""></a></li>
+     <li><a class="font-bold text-lg bg-blue-950 text-white rounded-xl p-2 m-1">Homepage</a></li>
+     <li><a class="font-bold text-lg bg-blue-950 text-white rounded-xl p-2 m-1">Portfolio</a></li>
+     <li><a class="font-bold text-lg bg-blue-950 text-white rounded-xl p-2 m-1">About</a></li>
+     <li><a class="font-bold text-lg bg-blue-950 text-white rounded-xl p-2 m-1">Settings</a></li>
+     <li><a class="font-bold text-lg bg-blue-700 text-white rounded-xl p-2 m-1 flex justify-between">Logout <i class="fa-solid fa-arrow-right-from-bracket"></i></a> </li>
+     </ul>
+     </div>
+     </div>
+    </nav>
+    <!-- header section -->
+<header class="">
+   <div class="carousel w-full">
+  <div id="slide1" class="carousel-item relative w-full">
+    <img
+      src="https://img.daisyui.com/images/stock/photo-1625726411847-8cbb60cc71e6.webp"
+      class="w-full" />
+    <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+      <a href="#slide4" class="btn btn-circle">❮</a>
+      <a href="#slide2" class="btn btn-circle">❯</a>
+    </div>
+  </div>
+  <div id="slide2" class="carousel-item relative w-full">
+    <img
+      src="https://img.daisyui.com/images/stock/photo-1609621838510-5ad474b7d25d.webp"
+      class="w-full" />
+    <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+      <a href="#slide1" class="btn btn-circle">❮</a>
+      <a href="#slide3" class="btn btn-circle">❯</a>
+    </div>
+  </div>
+ </div>
+</header>
+    <!-- end header section -->
+ <!-- Doi section -->
+  <section>
+    <div>
+        <h1 class="text-4xl font-bold text-center bg-yellow-200 p-2">খাঁটি দই এর সমাহার খাটির ছোয়া 
+                 <i class="fa-solid fa-bicycle p-2"></i></h1>
+        <p class="text-center p-2">আমাদের বিশেষ খাঁটি দই এর সমাহার উপভোগ করুন।</p>
+    </div>
+    <div class="grid gap-4 m-4 grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+
+        <div class="card order-1 shadow-lg shadow-[#CDCECA] p-5 overflow-hidden rounded-xl shadow-lg">
+            <img src="./assets/doi/1.webp" class="w-full  object-cover transition-transform duration-500 hover:scale-110"alt="Zoom Image"/>
+            <div class="flex justify-between items-center"><h2 class="text-xl font-bold p-2">খাঁটি কাপ দই</h2> <i class="fa-regular fa-heart favorite text-xl"></i></div>
+            <p>খাঁটি দই এর একটি বিশেষ প্রকার যা কাপের মধ্যে পরিবেশন করা হয়।</p>
+            <p class="font-bold p-2 text-lg">৳ ৯৯ টাকা</p>
+            <button class="order-btn">অর্ডার করুন</button>
+        </div>
+
+        <div class="card order-2 shadow-lg shadow-[#CDCECA] p-5 rounded-lg">
+            <img class="rounded-lg w-full  object-cover transition-transform duration-500 hover:scale-110" src="./assets/doi/রসমালাই ৫০০গ্রাম.webp" alt="mishti doi">
+            <div class="flex justify-between items-center"><h2 class="text-xl font-bold p-2">খাঁটি মাটির দই</h2> <i class="fa-regular fa-heart favorite text-xl"></i></div>
+            <p>মাটির পাত্রে তৈরি খাঁটি দই এর স্বাদ অতুলনীয়।</p>
+            <p class="font-bold p-2 text-lg">৳ ১২০ টাকা</p>
+            <button class="order-btn">অর্ডার করুন</button>
+        </div>
+
+        <div class="card order-3 shadow-lg shadow-[#CDCECA] p-5 overflow-hidden rounded-xl shadow-lg">
+            <img src="./assets/doi/3.webp" class="w-full  object-cover transition-transform duration-500 hover:scale-110"alt="Zoom Image"/>
+            <div class="flex justify-between items-center"><h2 class="text-xl font-bold p-2">কাপ দই কম্ব</h2> <i class="fa-regular fa-heart favorite text-xl"></i></div>
+            <p>কাপ দই এবং মিষ্টি দই এর সমাহার।</p>
+            <p class="font-bold p-2 text-lg">৳ 150 টাকা</p>
+            <button class="order-btn">অর্ডার করুন</button>
+        </div>
+
+        <div class="card order-4 shadow-lg shadow-[#CDCECA] p-5 rounded-lg">
+            <img class="rounded-lg w-full  object-cover transition-transform duration-500 hover:scale-110" src="./assets/doi/khirsa-kup.webp" alt="খিরসা কাপ দই">
+           <div class="flex justify-between items-center"><h2 class="text-xl font-bold p-2">খিরসা কাপ দই</h2> <i class="fa-regular fa-heart favorite text-xl"></i></div>
+            <p>খিরসা কাপ দই এর স্বাদ অতুলনীয়।</p>
+            <p class="font-bold p-2 text-lg">৳ ১৭০ টাকা</p>
+            <button class="order-btn">অর্ডার করুন</button>
+        </div>
+
+        <div class="card order-5 shadow-lg shadow-[#CDCECA] p-5 overflow-hidden rounded-xl shadow-lg">
+            <img src="./assets/doi/khirsa.webp" class="w-full  object-cover transition-transform duration-500 hover:scale-110"alt="Zoom Image"/>
+            <div class="flex justify-between items-center"><h2 class="text-xl font-bold p-2">খিরসা</h2> <i class="fa-regular fa-heart favorite text-xl"></i></div>
+            <p>খাঁটি দই এর একটি বিশেষ প্রকার যা কাপের মধ্যে পরিবেশন করা হয়।</p>
+            <p class="font-bold p-2 text-lg">৳ 300 টাকা</p>
+            <button class="order-btn">অর্ডার করুন</button>
+        </div>
+
+        <div class="card order-6 shadow-lg shadow-[#CDCECA] p-5 rounded-lg">
+            <img class="rounded-lg w-full  object-cover transition-transform duration-500 hover:scale-110" 
+            src="./assets/doi/MISTY-DOI-SMALL-02.webp" alt="mishti doi soto">
+            <div class="flex justify-between items-center"><h2 class="text-xl font-bold p-2">মিস্টি দই ছোট</h2> <i class="fa-regular fa-heart favorite text-xl"></i></div>
+            <p>মাটির পাত্রে তৈরি খাঁটি দই এর স্বাদ অতুলনীয়।</p>
+            <p class="font-bold p-2 text-lg">৳ ১২০ টাকা</p>
+            <button class="order-btn">অর্ডার করুন</button>
+        </div>
+
+        <div class="card order-7 shadow-lg shadow-[#CDCECA] p-5 overflow-hidden rounded-xl shadow-lg">
+            <img src="./assets/doi/tok-doi.webp" class="w-full  object-cover transition-transform duration-500 hover:scale-110"alt="টক দই"/>
+            <div class="flex justify-between items-center"><h2 class="text-xl font-bold p-2">টক দই</h2> <i class="fa-regular fa-heart favorite text-xl"></i></div>
+            <p>খাঁটি দই এর একটি বিশেষ প্রকার যা কাপের মধ্যে পরিবেশন করা হয়।</p>
+            <p class="font-bold p-2 text-lg">৳ 120 টাকা</p>
+            <button class="order-btn">অর্ডার করুন</button>
+        </div>
+
+        <div class="card order-8 shadow-lg shadow-[#CDCECA] p-5 rounded-lg">
+            <img class="rounded-lg w-full  object-cover transition-transform duration-500 hover:scale-110" 
+            src="./assets/doi/বড় সরা মিষ্টি দই.webp" alt="mishti doi">
+            <div class="flex justify-between items-center"><h2 class="text-xl font-bold p-2">বড় সরা মিষ্টি দই</h2> <i class="fa-regular fa-heart favorite text-xl"></i></div>
+            <p>মাটির পাত্রে তৈরি খাঁটি দই এর স্বাদ অতুলনীয়।</p>
+            <p class="font-bold p-2 text-lg">৳ ৩২০ টাকা</p>
+            <button class="order-btn">অর্ডার করুন</button>
+        </div>
+
+        <div class="card order-9 shadow-lg shadow-[#CDCECA] p-5 overflow-hidden rounded-xl shadow-lg">
+            <img src="./assets/doi/রসমালাই ৫০০গ্রাম.webp" class="w-full  object-cover transition-transform duration-500 hover:scale-110"alt="রসমালাই ৫০০গ্রাম"/>
+            <div class="flex justify-between items-center"><h2 class="text-xl font-bold p-2">রসমালাই ৫০০গ্রাম</h2> <i class="fa-regular fa-heart favorite text-xl"></i></div>
+            <p>খাঁটি দই এর একটি বিশেষ প্রকার যা কাপের মধ্যে পরিবেশন করা হয়।</p>
+            <p class="font-bold p-2 text-lg">৳ ৫০০ টাকা</p>
+            <button class="order-btn">অর্ডার করুন</button>
+        </div>
+
+        <div class="card order-10 shadow-lg shadow-[#CDCECA] p-5 rounded-lg">
+            <img class="rounded-lg w-full  object-cover transition-transform duration-500 hover:scale-110" src="./assets/doi/3.webp" alt="mishti doi">
+            <div class="flex justify-between items-center"><h2 class="text-xl font-bold p-2">খাটি মাটির দই</h2> <i class="fa-regular fa-heart favorite text-xl"></i></div>
+            <p>মাটির পাত্রে তৈরি খাঁটি দই এর স্বাদ অতুলনীয়।</p>
+            <p class="font-bold p-2 text-lg">৳ ১২০ টাকা</p>
+            <button class="order-btn">অর্ডার করুন</button>
+        </div>
+
+        <div class="card order-11 shadow-lg shadow-[#CDCECA] p-5 overflow-hidden rounded-xl shadow-lg">
+            <img src="./assets/doi/রেগুলার সরা মিষ্টি দই.webp" class="w-full  object-cover transition-transform duration-500 hover:scale-110"alt="Zoom Image"/>
+            <div class="flex justify-between items-center"><h2 class="text-xl font-bold p-2">রেগুলার সরা মিষ্টি দই</h2> <i class="fa-regular fa-heart favorite text-xl"></i></div>
+            <p>খাঁটি দই এর একটি বিশেষ প্রকার যা কাপের মধ্যে পরিবেশন করা হয়।</p>
+            <p class="font-bold p-2 text-lg">৳ ৪০০ টাকা</p>
+            <button class="order-btn">অর্ডার করুন</button>
+        </div>
+
+        <div class="card order-12 shadow-lg shadow-[#CDCECA] p-5 rounded-lg">
+            <img class="rounded-lg w-full  object-cover transition-transform duration-500 hover:scale-110" 
+            src="./assets/doi/শাহী-দই.webp" alt="শাহী দই">
+            <div class="flex justify-between items-center"><h2 class="text-xl font-bold p-2">শাহী দই</h2> <i class="fa-regular fa-heart favorite text-xl"></i></div>
+            <p>মাটির পাত্রে তৈরি খাঁটি দই এর স্বাদ অতুলনীয়।</p>
+            <p class="font-bold p-2 text-lg">৳ ২২০ টাকা</p>
+            <button class="order-btn">অর্ডার করুন</button>
+        </div>
+    </div>
+  </section>
+    <!-- end doi section -->
+      <!-- special doi section -->
+  <section>
+    <div>
+        <h1 class="text-4xl font-bold text-center bg-yellow-200 p-2">খাঁটি দই এর সমাহার খাটির ছোয়া 
+                 <i class="fa-solid fa-bicycle p-2"></i></h1>
+        <p class="text-center p-2">আমাদের বিশেষ খাঁটি দই এর সমাহার উপভোগ করুন।</p>
+    </div>
+    <div class="grid gap-4 m-4 grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+
+        <div class="card order-1 shadow-lg shadow-[#CDCECA] p-5 overflow-hidden rounded-xl shadow-lg">
+            <img src="./assets/doi/1.webp" class="w-full  object-cover transition-transform duration-500 hover:scale-110"alt="Zoom Image"/>
+            <div class="flex justify-between items-center"><h2 class="text-xl font-bold p-2">খাঁটি কাপ দই</h2> <i class="fa-regular fa-heart favorite text-xl"></i></div>
+            <p>খাঁটি দই এর একটি বিশেষ প্রকার যা কাপের মধ্যে পরিবেশন করা হয়।</p>
+            <p class="font-bold p-2 text-lg">৳ ৯৯ টাকা</p>
+            <button class="order-btn">অর্ডার করুন</button>
+        </div>
+
+        <div class="card order-2 shadow-lg shadow-[#CDCECA] p-5 rounded-lg">
+            <img class="rounded-lg w-full  object-cover transition-transform duration-500 hover:scale-110" src="./assets/doi/রসমালাই ৫০০গ্রাম.webp" alt="mishti doi">
+            <div class="flex justify-between items-center"><h2 class="text-xl font-bold p-2">খাঁটি মাটির দই</h2> <i class="fa-regular fa-heart favorite text-xl"></i></div>
+            <p>মাটির পাত্রে তৈরি খাঁটি দই এর স্বাদ অতুলনীয়।</p>
+            <p class="font-bold p-2 text-lg">৳ ১২০ টাকা</p>
+            <button class="order-btn">অর্ডার করুন</button>
+        </div>
+
+        <div class="card order-3 shadow-lg shadow-[#CDCECA] p-5 overflow-hidden rounded-xl shadow-lg">
+            <img src="./assets/doi/3.webp" class="w-full  object-cover transition-transform duration-500 hover:scale-110"alt="Zoom Image"/>
+            <div class="flex justify-between items-center"><h2 class="text-xl font-bold p-2">কাপ দই কম্ব</h2> <i class="fa-regular fa-heart favorite text-xl"></i></div>
+            <p>কাপ দই এবং মিষ্টি দই এর সমাহার।</p>
+            <p class="font-bold p-2 text-lg">৳ 150 টাকা</p>
+            <button class="order-btn">অর্ডার করুন</button>
+        </div>
+
+        <div class="card order-4 shadow-lg shadow-[#CDCECA] p-5 rounded-lg">
+            <img class="rounded-lg w-full  object-cover transition-transform duration-500 hover:scale-110" src="./assets/doi/khirsa-kup.webp" alt="খিরসা কাপ দই">
+           <div class="flex justify-between items-center"><h2 class="text-xl font-bold p-2">খিরসা কাপ দই</h2> <i class="fa-regular fa-heart favorite text-xl"></i></div>
+            <p>খিরসা কাপ দই এর স্বাদ অতুলনীয়।</p>
+            <p class="font-bold p-2 text-lg">৳ ১৭০ টাকা</p>
+            <button class="order-btn">অর্ডার করুন</button>
+        </div>
+
+        <div class="card order-5 shadow-lg shadow-[#CDCECA] p-5 overflow-hidden rounded-xl shadow-lg">
+            <img src="./assets/doi/khirsa.webp" class="w-full  object-cover transition-transform duration-500 hover:scale-110"alt="Zoom Image"/>
+            <div class="flex justify-between items-center"><h2 class="text-xl font-bold p-2">খিরসা</h2> <i class="fa-regular fa-heart favorite text-xl"></i></div>
+            <p>খাঁটি দই এর একটি বিশেষ প্রকার যা কাপের মধ্যে পরিবেশন করা হয়।</p>
+            <p class="font-bold p-2 text-lg">৳ 300 টাকা</p>
+            <button class="order-btn">অর্ডার করুন</button>
+        </div>
+
+        <div class="card order-6 shadow-lg shadow-[#CDCECA] p-5 rounded-lg">
+            <img class="rounded-lg w-full  object-cover transition-transform duration-500 hover:scale-110" 
+            src="./assets/doi/MISTY-DOI-SMALL-02.webp" alt="mishti doi soto">
+            <div class="flex justify-between items-center"><h2 class="text-xl font-bold p-2">মিস্টি দই ছোট</h2> <i class="fa-regular fa-heart favorite text-xl"></i></div>
+            <p>মাটির পাত্রে তৈরি খাঁটি দই এর স্বাদ অতুলনীয়।</p>
+            <p class="font-bold p-2 text-lg">৳ ১২০ টাকা</p>
+            <button class="order-btn">অর্ডার করুন</button>
+        </div>
+
+        <div class="card order-7 shadow-lg shadow-[#CDCECA] p-5 overflow-hidden rounded-xl shadow-lg">
+            <img src="./assets/doi/tok-doi.webp" class="w-full  object-cover transition-transform duration-500 hover:scale-110"alt="টক দই"/>
+            <div class="flex justify-between items-center"><h2 class="text-xl font-bold p-2">টক দই</h2> <i class="fa-regular fa-heart favorite text-xl"></i></div>
+            <p>খাঁটি দই এর একটি বিশেষ প্রকার যা কাপের মধ্যে পরিবেশন করা হয়।</p>
+            <p class="font-bold p-2 text-lg">৳ 120 টাকা</p>
+            <button class="order-btn">অর্ডার করুন</button>
+        </div>
+
+        <div class="card order-8 shadow-lg shadow-[#CDCECA] p-5 rounded-lg">
+            <img class="rounded-lg w-full  object-cover transition-transform duration-500 hover:scale-110" 
+            src="./assets/doi/বড় সরা মিষ্টি দই.webp" alt="mishti doi">
+            <div class="flex justify-between items-center"><h2 class="text-xl font-bold p-2">বড় সরা মিষ্টি দই</h2> <i class="fa-regular fa-heart favorite text-xl"></i></div>
+            <p>মাটির পাত্রে তৈরি খাঁটি দই এর স্বাদ অতুলনীয়।</p>
+            <p class="font-bold p-2 text-lg">৳ ৩২০ টাকা</p>
+            <button class="order-btn">অর্ডার করুন</button>
+        </div>
+
+        <div class="card order-9 shadow-lg shadow-[#CDCECA] p-5 overflow-hidden rounded-xl shadow-lg">
+            <img src="./assets/doi/রসমালাই ৫০০গ্রাম.webp" class="w-full  object-cover transition-transform duration-500 hover:scale-110"alt="রসমালাই ৫০০গ্রাম"/>
+            <div class="flex justify-between items-center"><h2 class="text-xl font-bold p-2">রসমালাই ৫০০গ্রাম</h2> <i class="fa-regular fa-heart favorite text-xl"></i></div>
+            <p>খাঁটি দই এর একটি বিশেষ প্রকার যা কাপের মধ্যে পরিবেশন করা হয়।</p>
+            <p class="font-bold p-2 text-lg">৳ ৫০০ টাকা</p>
+            <button class="order-btn">অর্ডার করুন</button>
+        </div>
+
+        <div class="card order-10 shadow-lg shadow-[#CDCECA] p-5 rounded-lg">
+            <img class="rounded-lg w-full  object-cover transition-transform duration-500 hover:scale-110" src="./assets/doi/3.webp" alt="mishti doi">
+            <div class="flex justify-between items-center"><h2 class="text-xl font-bold p-2">খাটি মাটির দই</h2> <i class="fa-regular fa-heart favorite text-xl"></i></div>
+            <p>মাটির পাত্রে তৈরি খাঁটি দই এর স্বাদ অতুলনীয়।</p>
+            <p class="font-bold p-2 text-lg">৳ ১২০ টাকা</p>
+            <button class="order-btn">অর্ডার করুন</button>
+        </div>
+
+        <div class="card order-11 shadow-lg shadow-[#CDCECA] p-5 overflow-hidden rounded-xl shadow-lg">
+            <img src="./assets/doi/রেগুলার সরা মিষ্টি দই.webp" class="w-full  object-cover transition-transform duration-500 hover:scale-110"alt="Zoom Image"/>
+            <div class="flex justify-between items-center"><h2 class="text-xl font-bold p-2">রেগুলার সরা মিষ্টি দই</h2> <i class="fa-regular fa-heart favorite text-xl"></i></div>
+            <p>খাঁটি দই এর একটি বিশেষ প্রকার যা কাপের মধ্যে পরিবেশন করা হয়।</p>
+            <p class="font-bold p-2 text-lg">৳ ৪০০ টাকা</p>
+            <button class="order-btn">অর্ডার করুন</button>
+        </div>
+
+        <div class="card order-12 shadow-lg shadow-[#CDCECA] p-5 rounded-lg">
+            <img class="rounded-lg w-full  object-cover transition-transform duration-500 hover:scale-110" 
+            src="./assets/doi/শাহী-দই.webp" alt="শাহী দই">
+            <div class="flex justify-between items-center"><h2 class="text-xl font-bold p-2">শাহী দই</h2> <i class="fa-regular fa-heart favorite text-xl"></i></div>
+            <p>মাটির পাত্রে তৈরি খাঁটি দই এর স্বাদ অতুলনীয়।</p>
+            <p class="font-bold p-2 text-lg">৳ ২২০ টাকা</p>
+            <button class="order-btn">অর্ডার করুন</button>
+        </div>
+    </div>
+  </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- footer section -->
+<footer class="footer sm:footer-horizontal bg-neutral text-neutral-content p-10">
+  <nav>
+    <h6 class="footer-title">Services</h6>
+    <a class="link link-hover">Branding</a>
+    <a class="link link-hover">Design</a>
+    <a class="link link-hover">Marketing</a>
+    <a class="link link-hover">Advertisement</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title">Company</h6>
+    <a class="link link-hover">About us</a>
+    <a class="link link-hover">Contact</a>
+    <a class="link link-hover">Jobs</a>
+    <a class="link link-hover">Press kit</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title">Legal</h6>
+    <a class="link link-hover">Terms of use</a>
+    <a class="link link-hover">Privacy policy</a>
+    <a class="link link-hover">Cookie policy</a>
+  </nav>
+</footer>
+<script src="./script.js"></script>
+</body>
+</html>
